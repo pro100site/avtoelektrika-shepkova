@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>\n<!-- built 29993 -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Мастерская по ремонту автоэлектрики — автоэлектрик в Алматы, Щепеткова 39</title>
+<meta name="description" content="Автоэлектрик на Щепеткова, 39 в Алматы: компьютерная диагностика, ремонт стартеров и генераторов, электроника и автосигнализации. Рейтинг 4,9 в 2ГИС, ежедневно 09:00–22:00.">
+<link rel="canonical" href="https://pro100site.github.io/avtoelektrika-shepkova/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_KZ">
+<meta property="og:site_name" content="Мастерская по ремонту автоэлектрики">
+<meta property="og:title" content="Мастерская по ремонту автоэлектрики — автоэлектрик в Алматы, Щепеткова 39">
+<meta property="og:description" content="Диагностика, стартеры и генераторы, электроника, автосигнализации. Щепеткова, 39 · 4,9 ★ в 2ГИС">
+<meta property="og:url" content="https://pro100site.github.io/avtoelektrika-shepkova/">
+<meta property="og:image" content="https://pro100site.github.io/avtoelektrika-shepkova/img/og-cover.jpg">
+<meta property="og:image:width" content="1080">
+<meta property="og:image:height" content="1080">
+<meta name="theme-color" content="#F1F4F7">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%226%22 fill=%22%230E141B%22/%3E%3Cpath d=%22M18 4 8 18h6l-2 10 10-14h-6z%22 fill=%22%23FFD447%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Russo+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script>document.documentElement.classList.add("js")</script>
+<style>
+:root{--paper:#F1F4F7;--ink:#0E141B;--muted:#586572;--line:rgba(18,40,74,.16);--wire:#1B3F8F;--wire2:#2F6BD8;--accent:#D9480F;--amber:#FFD447}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);line-height:1.55;background-color:var(--paper);background-image:linear-gradient(rgba(18,40,74,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(18,40,74,.055) 1px,transparent 1px);background-size:28px 28px;-webkit-font-smoothing:antialiased}
+img{max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:"Russo One",Inter,sans-serif;font-weight:400;letter-spacing:.005em}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 18px}
+.skip{position:absolute;left:-9999px;top:0}
+.skip:focus{left:8px;top:8px;z-index:99;background:#fff;padding:10px 14px;border-radius:8px}
+/* header */
+.hd{position:sticky;top:0;z-index:50;background:rgba(241,244,247,.93);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hd-in{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:62px}
+.brand{display:flex;align-items:center;gap:10px;min-width:0;flex:1 1 auto;overflow:hidden;text-decoration:none}
+.mark{width:36px;height:36px;flex:none;background:var(--ink);border-radius:9px;display:grid;place-items:center}
+.brand-t{min-width:0;display:flex;flex-direction:column;gap:2px}
+.brand-n{display:block;font-family:"Russo One",sans-serif;font-size:17px;line-height:1.05;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand-s{display:none;font-size:11px;line-height:1.1;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hd-tel{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;font:600 14px/1 Inter,sans-serif;color:#fff;background:var(--ink);padding:13px 14px;border-radius:10px;text-decoration:none;white-space:nowrap}
+.hd-tel-w{display:none}
+@media(min-width:430px){.hd-tel-w{display:inline}}
+@media(min-width:560px){.brand-s{display:block}.brand-n{font-size:19px}}
+/* hero */
+.hero{padding:24px 0 0}
+.hero-grid{display:grid;grid-template-columns:1fr;gap:22px}
+.chip{display:inline-flex;align-items:center;gap:8px;font:600 11px/1 "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--wire);background:rgba(27,63,143,.08);border:1px solid rgba(27,63,143,.18);padding:9px 12px;border-radius:999px}
+.chip::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent);flex:none}
+h1{margin:14px 0 0;font-size:clamp(2rem,9.2vw,4.05rem);line-height:1.03;overflow-wrap:break-word}
+.lead{margin:14px 0 0;font-size:clamp(.98rem,4.1vw,1.1rem);color:#35404D;max-width:33em}
+.rate{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:16px;font-size:.95rem;font-weight:600}
+.stars{color:#E39A12;letter-spacing:.12em;font-size:.95em;line-height:1}
+.rate span{font-weight:400;color:var(--muted)}
+.cta{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-align:center;min-height:54px;padding:8px 16px;border-radius:12px;font:600 15px/1.2 Inter,sans-serif;text-decoration:none;transition:background .2s ease,transform .15s ease}
+.btn:active{transform:translateY(1px)}
+.btn-p{background:var(--accent);color:#fff;box-shadow:0 10px 26px rgba(217,72,15,.22)}
+.btn-g{background:#fff;color:var(--ink);border:1.5px solid rgba(14,20,27,.22)}
+.note{margin:12px 0 0;font-size:.82rem;color:var(--muted)}
+.hero-fig{position:relative;margin:0;border-radius:18px;overflow:hidden;background:#0E141B;outline:1px solid rgba(27,63,143,.3);outline-offset:-1px}
+.hero-fig img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+.hero-fig::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,20,27,0) 52%,rgba(14,20,27,.78) 100%)}
+.fig-tag{position:absolute;left:12px;top:12px;z-index:2;display:inline-flex;align-items:center;gap:7px;padding:7px 10px;border-radius:8px;background:rgba(14,20,27,.72);color:#fff;font:600 10.5px/1 "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase}
+.fig-tag i{width:7px;height:7px;border-radius:50%;background:var(--amber);flex:none}
+.figcap{position:absolute;left:14px;right:14px;bottom:14px;z-index:2;margin:0;color:#fff;font:600 11.5px/1.35 "JetBrains Mono",monospace;letter-spacing:.05em;text-transform:uppercase;display:flex;align-items:center;gap:8px}
+.figcap i{width:8px;height:8px;border-radius:2px;background:var(--amber);flex:none}
+@media(min-width:900px){.hero{padding:36px 0 0}.hero-grid{grid-template-columns:1.06fr .94fr;gap:44px;align-items:start}.hero-fig{margin-top:6px}}
+/* facts strip */
+.strip{margin-top:28px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:rgba(255,255,255,.5)}
+.strip-in{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line)}
+.fact{background:rgba(244,247,250,.92);padding:14px 12px}
+.fact b{display:block;font:400 16px/1.2 "Russo One",sans-serif}
+.fact span{display:block;margin-top:5px;font-size:11.5px;line-height:1.3;color:var(--muted)}
+@media(min-width:760px){.strip-in{grid-template-columns:repeat(4,1fr)}.fact{padding:18px 20px}.fact b{font-size:18px}}
+/* sections */
+.sec{padding:46px 0 0}
+.sh-top{display:flex;align-items:center;gap:10px}
+.sh-n{font:600 11.5px/1 "JetBrains Mono",monospace;letter-spacing:.12em;color:var(--wire);padding:6px 8px;border:1px solid var(--line);border-radius:6px;background:#fff}
+.sh-d{flex:1 1 auto;height:1px;background:linear-gradient(90deg,var(--line),rgba(18,40,74,0))}
+h2{margin:12px 0 0;font-size:clamp(1.5rem,6.2vw,2.35rem);line-height:1.08}
+.sh-l{margin:10px 0 0;font-size:.96rem;color:#3B4653;max-width:46em}
+.sym-grid{display:grid;grid-template-columns:1fr;gap:10px;margin-top:20px}
+.sym{position:relative;background:#fff;border:1px solid var(--line);border-radius:14px;padding:15px 15px 15px 56px}
+.sym-i{position:absolute;left:14px;top:15px;width:30px;height:30px;border-radius:8px;background:rgba(27,63,143,.09);display:grid;place-items:center;color:var(--wire)}
+.sym h3{margin:0;font-size:15px;line-height:1.24}
+.sym p{margin:6px 0 0;font-size:.89rem;color:#404B57}
+@media(min-width:680px){.sym-grid{grid-template-columns:1fr 1fr}}
+@media(min-width:1000px){.sym-grid{grid-template-columns:repeat(3,1fr)}}
+.svc{list-style:none;margin:20px 0 0;padding:0;border-top:1px solid var(--line)}
+.svc li{display:grid;grid-template-columns:44px 1fr;gap:2px 8px;padding:16px 0;border-bottom:1px solid var(--line)}
+.svc-n{font:600 12px/1.7 "JetBrains Mono",monospace;color:var(--accent)}
+.svc h3{margin:0;font-size:17px;line-height:1.25}
+.svc p{grid-column:2;margin:6px 0 0;font-size:.92rem;color:#404B57}
+@media(min-width:860px){.svc li{grid-template-columns:64px 300px 1fr;align-items:start}.svc p{grid-column:3;margin:2px 0 0}.svc h3{font-size:18px}}
+.svc-note{margin:14px 0 0;font-size:.84rem;color:var(--muted)}
+.steps{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:1fr;gap:12px}
+.step{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;position:relative}
+.step b{display:block;font-family:"Russo One",sans-serif;font-weight:400;font-size:26px;line-height:1;color:var(--wire);margin-bottom:10px}
+.step h3{margin:0;font-size:15px;line-height:1.25}
+.step p{margin:6px 0 0;font-size:.9rem;color:#404B57}
+@media(min-width:820px){.steps{grid-template-columns:repeat(4,1fr);gap:14px}}
+.gal{display:grid;grid-template-columns:1fr;gap:10px;margin-top:20px}
+@media(min-width:700px){.gal{grid-template-columns:repeat(3,1fr)}}
+.gal figure{margin:0;position:relative;aspect-ratio:4/3;border-radius:14px;overflow:hidden;background:#DCE3EA;border:1px solid var(--line)}
+.gal img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;margin:0;padding:30px 12px 10px;background:linear-gradient(180deg,rgba(14,20,27,0),rgba(14,20,27,.8));color:#fff;font:600 11px/1.3 "JetBrains Mono",monospace;letter-spacing:.05em;text-transform:uppercase}
+.rev-grid{display:grid;grid-template-columns:1fr;gap:10px;margin-top:20px}
+@media(min-width:820px){.rev-grid{grid-template-columns:repeat(3,1fr)}}
+.rev{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}
+.rev p{margin:8px 0 0;font-size:.94rem;color:#26303B}
+.rev small{display:block;margin-top:12px;font:600 10.5px/1 "JetBrains Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.rev-src{margin:14px 0 0;font-size:.86rem}
+.rev-src a{color:var(--wire);font-weight:600}
+.c-grid{display:grid;grid-template-columns:1fr;gap:14px;margin-top:20px}
+.c-cards{display:grid;grid-template-columns:1fr;gap:10px}
+@media(min-width:560px){.c-cards{grid-template-columns:1fr 1fr}}
+@media(min-width:900px){.c-grid{grid-template-columns:1fr 1fr;align-items:start;gap:18px}}
+.cc{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;min-width:0}
+.cc label{display:block;margin-bottom:7px;font:600 10.5px/1 "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--wire)}
+.cc .v{display:block;font-size:.98rem;font-weight:600;color:var(--ink);text-decoration:none;word-break:break-word}
+.cc .v small{display:block;margin-top:4px;font-size:.82rem;font-weight:400;color:var(--muted)}
+.cc a.v:hover{color:var(--wire)}
+.map-wrap{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+#map{width:100%;height:300px;background:#E3E9EF}
+.map-ft{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:12px 14px}
+.map-ft span{font-size:.84rem;color:var(--muted)}
+.map-ft a{display:inline-flex;align-items:center;min-height:44px;font-size:.9rem;font-weight:600;color:var(--wire);text-decoration:none}
+/* final */
+.final{position:relative;margin:46px 0 0;border-radius:18px;overflow:hidden;background-color:var(--ink);background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:26px 26px;color:#fff;padding:26px 20px}
+.final h2{margin:0;font-size:clamp(1.38rem,5.6vw,2rem);line-height:1.12;color:#fff}
+.final p{margin:10px 0 0;font-size:.95rem;color:rgba(255,255,255,.74);max-width:38em}
+.final .cta{margin-top:18px}
+.final .btn-g{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.34)}
+@media(min-width:700px){.final{padding:38px 36px}}
+/* footer */
+.ft{margin-top:32px;border-top:1px solid var(--line);padding:24px 0 92px}
+.ft-in{display:flex;flex-direction:column;gap:6px;font-size:.85rem;color:var(--muted)}
+.ft-name{font-family:"Russo One",sans-serif;font-size:15px;line-height:1.3;color:var(--ink)}
+.ft a{color:var(--wire);font-weight:600;text-decoration:none}
+.fnt{display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:var(--accent)!important;text-decoration:underline!important;text-underline-offset:3px}
+@media(min-width:900px){.ft{padding-bottom:28px}}
+/* sticky */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px 14px;background:rgba(241,244,247,.96);backdrop-filter:blur(8px);border-top:1px solid var(--line);transform:translateY(115%);transition:transform .25s ease}
+.sticky.on{transform:none}
+.s-btn{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:12px;font:600 15px/1 Inter,sans-serif;text-decoration:none}
+.s-wa{background:var(--accent);color:#fff}
+.s-call{background:#fff;color:var(--ink);border:1.5px solid rgba(14,20,27,.2)}
+@media(min-width:900px){.sticky{display:none}}
+/* reveal */
+.rv{opacity:1;transform:none}
+.js .rv{opacity:0;transform:translateY(16px);transition:opacity .5s ease,transform .5s ease}
+.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+.hd-ico{display:none;flex:none}
+@media(max-width:359px){.hd-ico{display:block}.hd-tel-txt{display:none}.hd-tel{padding:13px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#contacts">Перейти к контактам</a>
+
+<header class="hd">
+  <div class="wrap hd-in">
+    <a class="brand" href="#top" aria-label="Автоэлектрика — наверх">
+      <span class="mark" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M14 2 5 14h6l-1.4 8L20 10h-6.4L14 2Z" fill="#FFD447"/></svg>
+      </span>
+      <span class="brand-t">
+        <span class="brand-n">Автоэлектрика</span>
+        <span class="brand-s">Щепеткова, 39 · ежедневно 09:00–22:00</span>
+      </span>
+    </a>
+    <a class="hd-tel" href="tel:+770****4554" aria-label="Позвонить: +7 707 591 45 54"><svg class="hd-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg><span class="hd-tel-txt"><span class="hd-tel-w">Позвонить&nbsp;</span>+7 707 591 45 54</span></a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-c rv">
+      <div class="chip">Автоэлектрик · Ауэзовский район</div>
+      <h1>Ищем причину<br>по цепи,<br>а не меняем<br>всё подряд</h1>
+      <p class="lead">Диагностика, ремонт стартеров и генераторов, электроника и автосигнализации. Мастерская на Щепеткова, 39 — ежедневно с 09:00 до 22:00.</p>
+      <div class="rate">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <span aria-hidden="true">4,9</span>
+        <span>· 165 оценок в 2ГИС</span>
+      </div>
+      <div class="cta">
+        <a class="btn btn-p" href="https://wa.me/77075914554?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%B8%D1%88%D1%83%20%D1%81%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0%20%D0%B0%D0%B2%D1%82%D0%BE%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D0%BA%D0%B8%20%D0%BD%D0%B0%20%D0%A9%D0%B5%D0%BF%D0%B5%D1%82%D0%BA%D0%BE%D0%B2%D0%B0%2C%2039" target="_blank" rel="noopener">Написать в WhatsApp</a>
+        <a class="btn btn-g" href="tel:+770****4554">Позвонить</a>
+      </div>
+      <p class="note">Цену называем до работ — после диагностики.</p>
+    </div>
+    <figure class="hero-fig rv">
+      <span class="fig-tag"><i></i>схема · цепь</span>
+      <img src="img/hero.jpg" width="900" height="1200" alt="Мастер с мультиметром проверяет предохранительный блок в подкапотном пространстве автомобиля" fetchpriority="high">
+      <figcaption class="figcap"><i></i>Щепеткова, 39 · 11-й микрорайон</figcaption>
+    </figure>
+  </div>
+  <div class="strip">
+    <div class="wrap strip-in">
+      <div class="fact"><b>4,9 ★</b><span>165 оценок и 146 отзывов в 2ГИС</span></div>
+      <div class="fact"><b>09:00–22:00</b><span>ежедневно, без выходных</span></div>
+      <div class="fact"><b>Щепеткова, 39</b><span>Ауэзовский район, Алматы</span></div>
+      <div class="fact"><b>WhatsApp</b><span>+7 707 591 45 54 — тот же номер</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="symptoms">
+  <div class="wrap">
+    <div class="sh rv">
+      <div class="sh-top"><span class="sh-n">01</span><span class="sh-d"></span></div>
+      <h2>С чем приезжают</h2>
+      <p class="sh-l">Чаще всего звонят с одной из этих проблем. Если симптома нет в списке — напишите, разберёмся по описанию.</p>
+    </div>
+    <div class="sym-grid">
+      <article class="sym rv">
+        <span class="sym-i" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M13 2 4.5 13.5H11L10 22l8.5-11.5H12L13 2Z"/></svg></span>
+        <h3>Не заводится утром</h3>
+        <p>Стартер щёлкает, но не крутит или крутит вхолостую. Смотрим стартер, втягивающее реле, массу и контакты.</p>
+      </article>
+      <article class="sym rv">
+        <span class="sym-i" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a5 5 0 0 1 5-5h6a5 5 0 0 1 5 5v3M4 15h16v3H4zM8 18v2M16 18v2"/></svg></span>
+        <h3>Горит «чек»</h3>
+        <p>Компьютерная диагностика покажет код ошибки. Часто это датчик, лямбда-зонд или повреждённая проводка.</p>
+      </article>
+      <article class="sym rv">
+        <span class="sym-i" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="8" width="16" height="9" rx="2"/><path d="M21 11v3M7 12v1M10 12v1"/></svg></span>
+        <h3>Садится аккумулятор</h3>
+        <p>Проверяем зарядку: генератор, реле-регулятор, диодный мост, клеммы.</p>
+      </article>
+      <article class="sym rv">
+        <span class="sym-i" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.2"/><path d="M5.5 20a6.5 6.5 0 0 1 13 0M4 4l16 16"/></svg></span>
+        <h3>Ошибка подушки (airbag)</h3>
+        <p>Частая причина после ремонта или аварии — шлейф или разъём. Восстанавливаем проводку и соединения.</p>
+      </article>
+      <article class="sym rv">
+        <span class="sym-i" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 12h8M8 15h5"/></svg></span>
+        <h3>Печка или стеклоподъёмник</h3>
+        <p>Предохранитель, моторчик, кнопка или контакт в двери — ищем, где пропадает питание.</p>
+      </article>
+      <article class="sym rv">
+        <span class="sym-i" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/><circle cx="12" cy="12" r="3"/></svg></span>
+        <h3>Сигнализация и автозапуск</h3>
+        <p>Подбираем, ставим и ремонтируем автосигнализации, разбираемся с некорректной работой.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="services">
+  <div class="wrap">
+    <div class="sh rv">
+      <div class="sh-top"><span class="sh-n">02</span><span class="sh-d"></span></div>
+      <h2>Что делаем</h2>
+      <p class="sh-l">Пять направлений мастерской. Стоимость называем до начала работ — после осмотра и диагностики.</p>
+    </div>
+    <ol class="svc">
+      <li class="rv"><span class="svc-n">01</span><h3>Ремонт стартеров и генераторов</h3><p>Снимаем, разбираем, меняем изношенные щётки, втулки, реле-регулятор и диоды. После ремонта проверяем на автомобиле.</p></li>
+      <li class="rv"><span class="svc-n">02</span><h3>Компьютерная диагностика</h3><p>Читаем коды ошибок, проверяем датчики и цепи. Объясняем, что нашли, и называем цену до начала работ.</p></li>
+      <li class="rv"><span class="svc-n">03</span><h3>Ремонт электронных систем авто</h3><p>Проводка, разъёмы, шлейфы, блоки и перепайка — в том числе после аварии или чужого ремонта.</p></li>
+      <li class="rv"><span class="svc-n">04</span><h3>Автосигнализации</h3><p>Подбор, установка и ремонт автосигнализаций.</p></li>
+      <li class="rv"><span class="svc-n">05</span><h3>Электрика салона</h3><p>Печка, стеклоподъёмники, подсветка, прикуриватель: находим, где пропадает питание или контакт.</p></li>
+    </ol>
+    <p class="svc-note rv">Услуги — из карточки мастерской в 2ГИС и отзывов клиентов. Полный прайс — в <a href="https://2gis.kz/almaty/firm/70000001035742012/tab/menu" target="_blank" rel="noopener">разделе «Цены» карточки 2ГИС</a>.</p>
+  </div>
+</section>
+
+<section class="sec" id="how">
+  <div class="wrap">
+    <div class="sh rv">
+      <div class="sh-top"><span class="sh-n">03</span><span class="sh-d"></span></div>
+      <h2>Как идёт поиск</h2>
+      <p class="sh-l">Четыре шага от звонка до проверки. Меняем только то, что вышло из строя.</p>
+    </div>
+    <ol class="steps">
+      <li class="step rv"><b>01</b><h3>Звонок или WhatsApp</h3><p>Опишите симптом: что случилось, когда появился, что уже проверяли.</p></li>
+      <li class="step rv"><b>02</b><h3>Диагностика</h3><p>Мастер смотрит машину и проходит цепь по порядку: от предохранителей до потребителя.</p></li>
+      <li class="step rv"><b>03</b><h3>Ремонт</h3><p>Называем цену до работ. Меняем то, что вышло из строя, без замены всего подряд.</p></li>
+      <li class="step rv"><b>04</b><h3>Проверка</h3><p>Заводим, читаем ошибки повторно, объясняем, что сделано, и даём советы по обслуживанию.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec" id="works">
+  <div class="wrap">
+    <div class="sh rv">
+      <div class="sh-top"><span class="sh-n">04</span><span class="sh-d"></span></div>
+      <h2>Из мастерской</h2>
+      <p class="sh-l">Генераторы, стартеры и жгуты проводки — основная работа на верстаке.</p>
+    </div>
+    <div class="gal">
+      <figure class="rv">
+        <img src="img/alternator.jpg" width="1200" height="900" alt="Разобранный автомобильный генератор на верстаке: статор, ротор и инструмент рядом" loading="lazy">
+        <figcaption>Генератор в разборе</figcaption>
+      </figure>
+      <figure class="rv">
+        <img src="img/starter.jpg" width="1200" height="900" alt="Стартер на верстаке: разобранное втягивающее реле, щётки и подшипники" loading="lazy">
+        <figcaption>Стартер: реле и щётки</figcaption>
+      </figure>
+      <figure class="rv">
+        <img src="img/harness.jpg" width="1200" height="900" alt="Разъём жгута проводки и блок предохранителей крупным планом" loading="lazy">
+        <figcaption>Жгут и разъёмы</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="reviews">
+  <div class="wrap">
+    <div class="sh rv">
+      <div class="sh-top"><span class="sh-n">05</span><span class="sh-d"></span></div>
+      <h2>Что говорят клиенты</h2>
+      <p class="sh-l">Отзывы из карточки 2ГИС, пересказанные коротко и без имён.</p>
+    </div>
+    <div class="rev-grid">
+      <article class="rev rv">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <p>Перестала заводиться: стартер крутил, а двигатель не запускался. Нашли причину, всё проверили и объяснили, на что смотреть дальше. Машина завелась с первого раза.</p>
+        <small>отзыв из 2ГИС</small>
+      </article>
+      <article class="rev rv">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <p>Горел «чек» после аварии — оказалось, повреждены провода. Восстановили и перепаяли, заодно сделали шлейф подушки: ошибка ушла.</p>
+        <small>отзыв из 2ГИС</small>
+      </article>
+      <article class="rev rv">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <p>Диагностику сделал быстро и разложил всё по полочкам. Цену назвал заранее, лишнего не навязывал.</p>
+        <small>отзыв из 2ГИС</small>
+      </article>
+    </div>
+    <p class="rev-src rv">Все отзывы — в <a href="https://2gis.kz/almaty/firm/70000001035742012/tab/reviews" target="_blank" rel="noopener">карточке 2ГИС: 146 отзывов, рейтинг 4,9</a>.</p>
+  </div>
+</section>
+
+<section class="sec" id="contacts">
+  <div class="wrap">
+    <div class="sh rv">
+      <div class="sh-top"><span class="sh-n">06</span><span class="sh-d"></span></div>
+      <h2>Контакты</h2>
+      <p class="sh-l">Мастерская в 11-м микрорайоне, недалеко от метро «Москва».</p>
+    </div>
+    <div class="c-grid">
+      <div class="c-cards">
+        <div class="cc rv">
+          <label>Телефон и WhatsApp</label>
+          <a class="v" href="tel:+770****4554">+7 707 591 45 54<small>звонок или сообщение в WhatsApp</small></a>
+        </div>
+        <div class="cc rv">
+          <label>Адрес</label>
+          <span class="v">улица Щепеткова, 39<small>Ауэзовский район, Алматы, 050035</small></span>
+        </div>
+        <div class="cc rv">
+          <label>Часы работы</label>
+          <span class="v">Ежедневно 09:00–22:00<small>без выходных</small></span>
+        </div>
+        <div class="cc rv">
+          <label>2ГИС</label>
+          <a class="v" href="https://2gis.kz/almaty/firm/70000001035742012" target="_blank" rel="noopener">Карточка мастерской<small>рейтинг 4,9 · 165 оценок</small></a>
+        </div>
+      </div>
+      <div class="map-wrap rv">
+        <div id="map" role="img" aria-label="Карта: улица Щепеткова, 39, Алматы"></div>
+        <div class="map-ft">
+          <span>Ориентир: 11-й микрорайон, метро «Москва»</span>
+          <a href="https://2gis.kz/almaty/firm/70000001035742012" target="_blank" rel="noopener">Открыть в 2ГИС →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <section class="final rv">
+    <h2>Не заводится или<br>горит «чек»?</h2>
+    <p>Напишите в WhatsApp, что случилось с машиной, — подскажем, с чего начать, и договоримся о времени.</p>
+    <div class="cta">
+      <a class="btn btn-p" href="https://wa.me/77075914554?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%B8%D1%88%D1%83%20%D1%81%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0%20%D0%B0%D0%B2%D1%82%D0%BE%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D0%BA%D0%B8%20%D0%BD%D0%B0%20%D0%A9%D0%B5%D0%BF%D0%B5%D1%82%D0%BA%D0%BE%D0%B2%D0%B0%2C%2039" target="_blank" rel="noopener">Написать в WhatsApp</a>
+      <a class="btn btn-g" href="tel:+770****4554">Позвонить</a>
+    </div>
+  </section>
+</div>
+</main>
+
+<footer class="ft">
+  <div class="wrap ft-in">
+    <div class="ft-name">Мастерская по ремонту автоэлектрики</div>
+    <div>улица Щепеткова, 39 · Ауэзовский район · Алматы, 050035</div>
+    <div>Ежедневно 09:00–22:00 · <a href="tel:+770****4554">+7 707 591 45 54</a> · <a href="https://wa.me/77075914554" target="_blank" rel="noopener">WhatsApp</a></div>
+    <div>Сайт сделан бесплатно · <a class="fnt" href="https://fntai.org" target="_blank" rel="noopener">FNT AI</a></div>
+  </div>
+</footer>
+
+<div class="sticky" id="sticky">
+  <a class="s-btn s-call" href="tel:+770****4554">Позвонить</a>
+  <a class="s-btn s-wa" href="https://wa.me/77075914554" target="_blank" rel="noopener">WhatsApp</a>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+(function(){
+  var doc=document.documentElement;
+  var els=[].slice.call(document.querySelectorAll(".rv"));
+  function showAll(){els.forEach(function(e){e.classList.add("in")});}
+  if("IntersectionObserver" in window){
+    var io=new IntersectionObserver(function(en){
+      en.forEach(function(x){ if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target);} });
+    },{rootMargin:"0px 0px -8% 0px",threshold:0.08});
+    els.forEach(function(e){io.observe(e)});
+  } else { showAll(); }
+  setTimeout(function(){ [].slice.call(document.querySelectorAll(".rv:not(.in)")).forEach(function(e){ if(e.getBoundingClientRect().top < window.innerHeight) e.classList.add("in"); }); },1600);
+  setTimeout(showAll, 4000);
+
+  var sticky=document.getElementById("sticky");
+  function onScroll(){ if(!sticky) return; sticky.classList.toggle("on", window.scrollY > window.innerHeight*0.7); }
+  window.addEventListener("scroll", onScroll, {passive:true}); onScroll();
+
+  var mapEl=document.getElementById("map");
+  if(mapEl && window.L){
+    var map=L.map(mapEl,{scrollWheelZoom:false, zoomControl:true}).setView([43.2223,76.87635],17);
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:"&copy; OpenStreetMap"}).addTo(map);
+    L.circleMarker([43.2223,76.87635],{radius:9,color:"#D9480F",weight:3,fillColor:"#FFD447",fillOpacity:1}).addTo(map).bindPopup("Мастерская по ремонту автоэлектрики<br>Щепеткова, 39");
+    setTimeout(function(){map.invalidateSize()},600);
+    window.addEventListener("resize", function(){map.invalidateSize()});
+  }
+})();
+</script>
+</body>
+</html>
